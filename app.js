@@ -330,6 +330,11 @@ function imgAttrs(src, alt) {
   return `src="${getHiResUrl(src)}" data-fallback="${src}" alt="${alt.replace(/"/g, "&quot;")}" loading="lazy"`;
 }
 
+// Keep the photo and its brand mark in one square at every display size.
+function catalogPhoto(p, className = "") {
+  return `<span class="catalog-photo ${className}"><img ${imgAttrs(p.img, p.name)} /></span>`;
+}
+
 function attachImageFallbacks(root = document) {
   root.querySelectorAll("img[data-fallback]").forEach((img) => {
     img.addEventListener("error", function handleErr() {
@@ -418,7 +423,7 @@ function renderProductCard(p, animIdx = 0) {
   return `
     <article class="product-card anim-in ${isDet ? "is-detergent" : "is-auto"}" style="animation-delay:${delay}ms">
       <button type="button" class="product-thumb" data-quickview="${p.sku}" aria-label="Detail ${p.name}" aria-haspopup="dialog">
-        <img ${imgAttrs(p.img, p.name)} />
+        ${catalogPhoto(p)}
         <span class="product-badge">${p.badge}</span>
         <span class="product-sku-tag">${p.sku}</span>
       </button>
@@ -549,7 +554,7 @@ function renderCart() {
       subtotal += lineTotal;
       return `
         <div class="cart-item">
-          <img ${imgAttrs(p.img, p.name)} />
+          ${catalogPhoto(p)}
           <div>
             <div class="cart-item-title">${p.name}</div>
             <div class="cart-item-price">${formatRupiah(p.price)} × ${entry.qty} = ${formatRupiah(lineTotal)}</div>
@@ -922,7 +927,7 @@ function openProductModal(sku, trigger = document.activeElement) {
   if (!p) return;
   const body = document.getElementById("modal-body");
   body.innerHTML = `
-    <img class="modal-img" ${imgAttrs(p.img, p.name)} />
+    ${catalogPhoto(p, "modal-img")}
     <div class="modal-info">
       <div class="product-cat ${p.category === "detergent" ? "is-detergent" : ""}">${CATEGORY_LABELS[p.category] || p.category} · ${p.badge}</div>
       <h3 id="modal-title">${p.name}</h3>
@@ -1603,7 +1608,7 @@ function renderBestSellerList(elId, entries, mp) {
       return `
         <a class="bs-item bs-link-only ${mp}" href="${href}" target="_blank" rel="noopener">
           <div class="bs-rank">#${idx + 1}</div>
-          <img ${imgAttrs(p.img, p.name)} />
+          ${catalogPhoto(p)}
           <div class="bs-info">
             <div class="bs-name">${p.name}</div>
             <div class="bs-price-row">
