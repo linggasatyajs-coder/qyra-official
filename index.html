@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Corner Co. — Official Store QYRA Auto Care &amp; Detergent</title>
+  <meta name="description" content="Official Website Corner Co. (PT. Cahya Kriya Group) — rangkaian perawatan kendaraan QYRA Auto Care dan Detergent Cair berkualitas langsung dari pabrik." />
+  <link rel="icon" type="image/png" href="assets/favicon-corner.png?v=1" />
+  <link rel="apple-touch-icon" href="assets/favicon-corner.png?v=1" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=store-45" />
+</head>
+<body>
+  <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;pointer-events:none">
+    <defs>
+      <filter id="hero-cutout-clean" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+        <feMorphology in="SourceAlpha" operator="erode" radius="0.55" result="trimmed"/>
+        <feComposite in="SourceGraphic" in2="trimmed" operator="in"/>
+      </filter>
+    </defs>
+  </svg>
+  <!-- Sticky Glass Navigation (appears smoothly when scrolling past hero) -->
+  <nav class="sticky-nav" id="sticky-nav" aria-label="Navigasi Tetap">
+    <div class="container sticky-nav-inner">
+      <a href="#beranda" class="sticky-brand" aria-label="Kembali ke atas">
+        <img src="assets/logo-corner.png" alt="CORNER — PT. Cahya Kriya Group" />
+      </a>
+      <div class="sticky-links" id="sticky-links">
+        <a href="#beranda" data-section="beranda" class="home-link" aria-label="Home"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="2" stroke-linejoin="round" fill="none"><path d="M3 10 12 3l9 7v11h-6v-7H9v7H3Z"/></svg><span>Home</span></a>
+        <a href="#tentang" data-section="tentang">Tentang</a>
+        <a href="#katalog" data-section="katalog">Produk</a>
+        <a href="#bestseller" data-section="bestseller">Best Seller</a>
+        <a href="#custom" data-section="custom">Custom</a>
+        <a href="#faq" data-section="faq">FAQ</a>
+      </div>
+      <div class="sticky-actions">
+        <button class="cart-btn sticky-cart-btn" id="sticky-open-cart-btn" type="button" aria-label="Buka Keranjang">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+            <path d="M3 6h18"></path>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-badge" id="sticky-cart-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Split-Screen Hero (inspired by bold editorial showcase) -->
+  <section class="split-hero" id="legacy-showcase" hidden aria-hidden="true" inert>
+    <!-- Unified Top Navigation Bar (spans both white & blue header columns, serves as upper growth limit) -->
+
+
+
+
+    <!-- Left Pure White Column -->
+    <div class="hero-left">
+      <div class="hero-bg-aura" id="hero-bg-aura" aria-hidden="true"></div>
+
+      </div>
+
+    <!-- Right Bold Corner Blue Showcase Column -->
+    <div class="hero-right">
+      <div class="hero-bg-parallax" id="hero-bg-parallax" aria-hidden="true">
+        <div class="hero-bg-orb hero-bg-orb-1"></div>
+        <div class="hero-bg-orb hero-bg-orb-2"></div>
+      </div>
+      <div class="showcase-top">
+        <div class="progress-track">
+          <div class="progress-fill" id="hero-progress"></div>
+        </div>
+
+      </div>
+
+      <div class="showcase-stage">
+        <div class="giant-counter" id="hero-counter" aria-label="Slide 01">
+          <span class="no">N°</span>
+          <svg class="num-svg" viewBox="0 0 156 132" preserveAspectRatio="xMaxYMin meet" aria-hidden="true">
+            <text id="hero-num" x="152" y="108" text-anchor="end">01</text>
+          </svg>
+          <div class="showcase-controls">
+            <button type="button" class="circle-nav-btn" id="hero-prev" aria-label="Halaman sebelumnya">‹</button>
+            <button type="button" class="circle-nav-btn" id="hero-next" aria-label="Halaman berikutnya">›</button>
+          </div>
+        </div>
+
+        <div class="pedestal-row" id="hero-pedestals"></div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- Clean Success Stories & Metrics Band (inspired by image 2) -->
+    <div class="store-intro">
+    <section class="story-strip" id="tentang">
+      <div class="corner-intro" id="beranda">
+    <header class="hero-nav">
+      <nav class="hero-nav-links" aria-label="Navigasi Utama">
+        <a href="#beranda" class="active home-link" aria-label="Home"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="2" stroke-linejoin="round" fill="none"><path d="M3 10 12 3l9 7v11h-6v-7H9v7H3Z"/></svg><span>Home</span></a>
+        <a href="#katalog">Katalog</a>
+        <a href="#bestseller">Best Seller</a>
+        <a href="#custom">Custom</a>
+      </nav>
+      <div class="hero-nav-right">
+        <div class="hero-mini-search">
+          <input type="search" id="hero-search-input" placeholder="Cari produk..." aria-label="Cari produk cepat" />
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+        </div>
+        <button class="cart-btn" id="open-cart-btn" type="button" aria-label="Buka Keranjang Belanja">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+            <path d="M3 6h18"></path>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-badge" id="cart-badge">0</span>
+        </button>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Buka Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+    <div class="mobile-drawer" id="mobile-drawer">
+      <a href="#katalog">Katalog (22 Produk)</a>
+      <a href="#bestseller">Best Seller Shopee &amp; TikTok</a>
+      <a href="#custom">Kualitas Custom</a>
+      <a href="#faq">FAQ</a>
+      <a href="#" id="mobile-wa-link" class="btn btn-blue" target="_blank" rel="noopener">Order via WhatsApp</a>
+    </div>
+        <div class="intro-content">
+      <div class="hero-copy">
+        <div class="hero-brand-mark">
+          <img src="assets/logo-corner.png" alt="CORNER — PT. Cahya Kriya Group" class="hero-logo-img" />
+          <span class="hb-sub">Official Store · QYRA Chemical Care</span>
+        </div>
+
+        <h1 class="intro-title">
+          <span class="intro-title-line">Bersihkan <span class="intro-outline">Setiap</span></span>
+          <span class="intro-title-line"><span class="intro-outline">Perjalanan</span> dengan</span>
+          <span class="intro-title-line">Harga Pabrik</span>
+        </h1>
+
+        <div class="hero-actions">
+          <a href="#katalog" class="btn btn-blue btn-lg"><span class="action-prefix">Jelajahi 22 </span>Produk</a>
+          <a href="#bestseller" class="btn btn-ghost-dark btn-lg"><span class="action-prefix">Lihat </span>Best Seller</a>
+        </div>
+
+        <div class="hero-trust-row">
+          <span>Langsung dari Pabrik</span>
+          <span>Siap Kirim Se-Indonesia</span>
+          <span>Melayani Kualitas Custom</span>
+        </div>
+      </div>
+        <figure class="story-portrait">
+          <img src="assets/corner-ani-proportional.png" alt="Potret profil Ani mengenakan seragam CORNER" width="1086" height="1448" fetchpriority="high">
+        </figure>
+        </div>
+      </div>
+      <div class="container story-grid">
+        <div class="story-left">
+          <span class="eyebrow">TENTANG KAMI</span>
+          <h2>Cerita &amp; Kualitas <span class="text-blue">Corner Co.</span></h2>
+          <p>
+            Sebagai bagian dari <strong>PT. Cahya Kriya Group</strong> di Jawa Timur, Indonesia, kami meracik produk
+            perawatan kendaraan <strong>QYRA Auto Care</strong> dan <strong>Detergent Cair</strong> dengan formula yang
+            konsisten, aman digunakan harian, dan ekonomis untuk rumah tangga hingga usaha cuci steam.
+          </p>
+        </div>
+
+        <div class="story-metrics">
+          <div class="metric-box">
+            <span class="metric-num">99K+</span>
+            <span class="metric-label">Unit Terjual</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-num">36K+</span>
+            <span class="metric-label">A01 Best Seller</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-num">22</span>
+            <span class="metric-label">Produk Resmi</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-num">100ml–5L</span>
+            <span class="metric-label">Eceran &amp; Grosir</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    </div>
+
+    <!-- Complete 22-Product Catalog -->
+    <section class="section" id="katalog">
+      <div class="container">
+        <div class="catalog-top">
+          <div>
+            <span class="eyebrow">KOLEKSI LENGKAP</span>
+            <h2 class="section-title">Produk</h2>
+            <p class="section-sub">Semua produk dikirim langsung dari gudang resmi Corner Co. (PT. Cahya Kriya Group).</p>
+          </div>
+          <div class="catalog-tools">
+            <div class="search-box">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.3-4.3"></path>
+              </svg>
+              <input type="search" id="search-input" placeholder="Cari produk" aria-label="Cari produk atau SKU" />
+            </div>
+            <select id="sort-select" class="sort-select" aria-label="Urutkan produk">
+              <option value="terlaris">Terlaris</option>
+              <option value="harga-asc">Harga Terendah</option>
+              <option value="harga-desc">Harga Tertinggi</option>
+              <option value="nama">Nama A – Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="filter-pills" id="filter-pills" role="group" aria-label="Filter kategori produk">
+          <button class="pill active" data-category="semua" type="button">Semua (22)</button>
+          <button class="pill" data-category="pengkilap" type="button">Pengkilap &amp; Semir</button>
+          <button class="pill" data-category="shampoo" type="button">Shampoo Wax</button>
+          <button class="pill" data-category="oil" type="button">Silicon Oil</button>
+          <button class="pill" data-category="paket" type="button">Paket Hemat</button>
+          <button class="pill" data-category="detergent" type="button">Detergent Cair</button>
+          <button class="pill" data-category="aplikator" type="button">Aplikator</button>
+        </div>
+
+        <div class="product-grid" id="product-grid"></div>
+        <div class="empty-state hidden" id="empty-state">
+          <p>Produk tidak ditemukan untuk pencarian tersebut.</p>
+          <button class="btn btn-ghost-dark btn-sm" id="reset-filter-btn" type="button">Tampilkan Semua</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Best Seller Shopee & TikTok Shop (Right After Catalog as Requested) -->
+    <section class="section bestseller-section" id="bestseller">
+      <div class="container">
+        <div class="bs-head">
+          <span class="eyebrow">DATA PENJUALAN RESMI</span>
+          <h2 class="section-title">Best Seller <span class="text-blue">Shopee &amp; TikTok Shop</span></h2>
+          <p class="section-sub">Produk paling banyak dipilih pelanggan dari toko resmi kami di kedua marketplace.</p>
+        </div>
+
+        <div class="bs-grid">
+          <!-- Shopee Column -->
+          <div class="bs-column shopee">
+            <div class="bs-col-head">
+              <div>
+                <span class="bs-mp-tag shopee">SHOPEE</span>
+                <h3>QYRA Auto Official</h3>
+                <p>99.140+ total unit terjual dari SKU aktif</p>
+              </div>
+              <a href="#" id="bs-shopee-link" class="btn btn-shopee btn-sm" target="_blank" rel="noopener">Kunjungi Toko ›</a>
+            </div>
+            <div class="bs-list" id="bs-shopee-list"></div>
+          </div>
+
+          <!-- TikTok Shop Column -->
+          <div class="bs-column tiktok">
+            <div class="bs-col-head">
+              <div>
+                <span class="bs-mp-tag tiktok">TIKTOK SHOP</span>
+                <h3>Corner Co.</h3>
+                <p>Produk unggulan favorit live &amp; keranjang kuning</p>
+              </div>
+              <a href="#" id="bs-tiktok-link" class="btn btn-dark btn-sm" target="_blank" rel="noopener">Kunjungi Toko ›</a>
+            </div>
+            <div class="bs-list" id="bs-tiktok-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Custom Quality Feature Band -->
+    <section class="section custom-band" id="custom">
+      <div class="container custom-grid">
+        <div class="custom-copy">
+          <span class="eyebrow">LAYANAN KHUSUS</span>
+          <h2 class="section-title">Butuh Kualitas <span class="text-blue">Custom</span>?</h2>
+          <p>
+            Jika Anda menginginkan kualitas custom — mulai dari tingkat kilap, kekentalan, aroma, hingga kemasan khusus
+            untuk usaha cuci steam, bengkel, komunitas, atau reseller — tim <strong>Corner Co. (PT. Cahya Kriya Group)</strong>
+            siap membantu langsung dari lini produksi kami.
+          </p>
+          <div class="custom-actions">
+            <a href="#" id="custom-wa-link" class="btn btn-blue btn-lg" target="_blank" rel="noopener">Hubungi Kami (WA)</a>
+            <button type="button" class="btn btn-ghost-dark btn-lg" id="custom-ai-btn">Tanya CS AI</button>
+          </div>
+        </div>
+        <div class="custom-visual">
+          <img src="assets/hero-banner.jpg" alt="Lini lengkap produk Corner Co. × QYRA Auto Care" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Minimal FAQ -->
+    <section class="section faq-section" id="faq">
+      <div class="container faq-wrap">
+        <div class="bs-head">
+          <span class="eyebrow">TANYA JAWAB</span>
+          <h2 class="section-title">Pertanyaan Umum</h2>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <div class="faq-item open">
+            <button class="faq-q" type="button" aria-expanded="true">
+              <span>Apa hubungan Corner Co. dengan produk QYRA?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              <p><strong>Corner Co.</strong> (bagian dari <strong>PT. Cahya Kriya Group</strong>) memproduksi dan memasarkan rangkaian perawatan kendaraan merek <strong>QYRA Auto Care</strong> serta <strong>Detergent Cair</strong> resmi di Shopee (<strong>QYRA Auto Official</strong>), Tokopedia, dan TikTok Shop (<strong>Corner Co.</strong>).</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>Apa bedanya A01 Eco dengan A00 Silicon Oil Premium?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              <p><strong>A01 Eco (1L / 5L)</strong> adalah emulsi silikon ekonomis untuk pemakaian harian body &amp; ban. Sedangkan <strong>A00 Silicon Super Premium (100ml / 1L)</strong> memiliki konsentrasi lebih tinggi untuk kilap pekat dan perlindungan karet lebih tahan lama.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>Apakah bisa pesan kualitas custom (formulasi / aroma / kemasan)?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              <p><strong>Bisa.</strong> Hubungi kami lewat tombol WhatsApp atau tanyakan dulu melalui <strong>CS AI</strong> untuk diskusi spesifikasi, jumlah minimum, dan penawaran harga.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>Bagaimana cara order eceran maupun grosir?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              <p>Untuk eceran &amp; COD, checkout langsung di <strong>Shopee (QYRA Auto Official)</strong> atau <strong>TikTok Shop (Corner Co.)</strong>. Untuk grosir/custom, masukkan produk ke keranjang lalu klik <strong>Pesan via WhatsApp</strong>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Clean Dark Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-logo-wrap">
+          <img src="assets/logo-corner-white.png" alt="CORNER — PT. Cahya Kriya Group" class="footer-logo-img" />
+        </div>
+        <p class="footer-desc">Bagian dari <strong>PT. Cahya Kriya Group</strong> · Jawa Timur, Indonesia. Official store produk <strong>QYRA Auto Care</strong> dan <strong>Detergent Cair</strong>.</p>
+      </div>
+      <div>
+        <h4>Navigasi</h4>
+        <ul class="footer-links">
+          <li><a href="#katalog">Katalog (22 Produk)</a></li>
+          <li><a href="#bestseller">Best Seller</a></li>
+          <li><a href="#custom">Kualitas Custom</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Toko Resmi</h4>
+        <ul class="footer-links">
+          <li><a href="#" id="footer-shopee-link" target="_blank" rel="noopener">Shopee — QYRA Auto Official</a></li>
+          <li><a href="#" id="footer-tokopedia-link" target="_blank" rel="noopener">Tokopedia — Corner Co.</a></li>
+          <li><a href="#" id="footer-tiktok-link" target="_blank" rel="noopener">TikTok Shop — Corner Co.</a></li>
+          <li><a href="#" id="footer-wa-link" target="_blank" rel="noopener">WhatsApp: 0851-1327-6137</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Ekspedisi</h4>
+        <ul class="footer-links muted">
+          <li>J&amp;T Express</li>
+          <li>J&amp;T Cargo</li>
+          <li>SPX Hemat</li>
+          <li>SPX Standard</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Corner Co. — PT. Cahya Kriya Group · Jawa Timur, Indonesia.</p>
+      <p>Official Store QYRA Auto Care &amp; Detergent Cair</p>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div class="drawer-backdrop hidden" id="cart-backdrop"></div>
+  <aside class="cart-drawer hidden" id="cart-drawer" aria-label="Keranjang Belanja">
+    <div class="drawer-head">
+      <div>
+        <h3>Keranjang Belanja</h3>
+        <span class="drawer-sub">Corner Co. × QYRA Auto Official</span>
+      </div>
+      <button class="icon-close" id="close-cart-btn" type="button" aria-label="Tutup Keranjang">&times;</button>
+    </div>
+    <div class="drawer-body" id="cart-items"></div>
+    <div class="drawer-foot">
+      <div class="cart-form">
+        <input type="text" id="buyer-name" placeholder="Nama lengkap (opsional)" aria-label="Nama lengkap" />
+        <input type="text" id="buyer-city" placeholder="Kota / Kecamatan tujuan (opsional)" aria-label="Kota tujuan" />
+      </div>
+      <div class="subtotal-row">
+        <span>Estimasi Subtotal</span>
+        <strong id="cart-subtotal">Rp 0</strong>
+      </div>
+      <button class="btn btn-blue btn-block btn-lg" id="checkout-wa-btn" type="button">Pesan via WhatsApp</button>
+      <div class="drawer-alt-links">
+        <a href="#" id="drawer-shopee-link" class="btn btn-shopee btn-sm" target="_blank" rel="noopener">Checkout Shopee</a>
+        <a href="#" id="drawer-tiktok-link" class="btn btn-dark btn-sm" target="_blank" rel="noopener">TikTok Corner Co.</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Product Quick-View Modal -->
+  <div class="modal-backdrop hidden" id="modal-backdrop">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="icon-close modal-close" id="close-modal-btn" type="button" aria-label="Tutup Detail">&times;</button>
+      <div class="modal-grid" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Floating AI CS Widget -->
+  <button class="ai-fab" id="ai-fab" type="button" aria-label="Buka CS AI QYRA Corner Co.">
+    <span class="ai-fab-dot" aria-hidden="true"></span>
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+    </svg>
+    <span>CS AI</span>
+  </button>
+
+  <section class="ai-panel hidden" id="ai-panel" aria-label="Asisten CS AI Corner Co. × QYRA">
+    <div class="ai-head">
+      <div class="ai-head-info">
+        <div class="ai-avatar">Q</div>
+        <div>
+          <div class="ai-title">QYRA AI <span class="ai-pill-tag">CS</span></div>
+          <div class="ai-status"><span class="ai-status-dot"></span> Online 24 Jam · Corner Co.</div>
+        </div>
+      </div>
+      <div class="ai-head-actions">
+        <button class="ai-icon-btn" id="ai-reset-btn" type="button" title="Ulangi" aria-label="Ulangi percakapan">↻</button>
+        <button class="ai-icon-btn" id="ai-close-btn" type="button" title="Tutup" aria-label="Tutup CS AI">&times;</button>
+      </div>
+    </div>
+    <div class="ai-messages" id="ai-messages"></div>
+    <div class="ai-quick-replies" id="ai-quick-replies">
+      <button type="button" class="ai-chip" data-prompt="Rekomendasi produk untuk motor">Rekomendasi motor</button>
+      <button type="button" class="ai-chip" data-prompt="Apa bedanya A01 vs A00?">Bedanya A01 vs A00</button>
+      <button type="button" class="ai-chip" data-prompt="Info detergent cair 5 liter">Detergent 5L</button>
+      <button type="button" class="ai-chip" data-prompt="Apakah bisa pesan kualitas custom?">Kualitas custom</button>
+      <button type="button" class="ai-chip" data-prompt="Cek isi keranjang saya">Cek keranjang</button>
+    </div>
+    <form class="ai-form" id="ai-form" autocomplete="off">
+      <input type="text" id="ai-input" placeholder="Tanya produk, SKU, cara pakai..." aria-label="Ketik pertanyaan untuk CS AI" />
+      <button class="ai-send-btn" type="submit" aria-label="Kirim pesan">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <line x1="22" y1="2" x2="11" y2="13"></line>
+          <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+        </svg>
+      </button>
+    </form>
+  </section>
+
+  <!-- WhatsApp Order Receipt Preview Modal -->
+  <div class="modal-backdrop hidden" id="wa-receipt-backdrop">
+    <div class="modal-card wa-receipt-card" role="dialog" aria-modal="true" aria-labelledby="wa-receipt-title">
+      <button class="icon-close modal-close" id="close-wa-receipt-btn" type="button" aria-label="Tutup Nota">&times;</button>
+      <div class="wa-receipt-head">
+        <h3 id="wa-receipt-title">Template Pesanan WhatsApp</h3>
+        <p>Gambar nota resmi dilengkapi foto produk &amp; rincian pesanan. Lampirkan/tempel gambar ke chat WhatsApp saat mengirim.</p>
+      </div>
+      <div class="wa-receipt-preview-wrap">
+        <canvas id="wa-receipt-canvas" class="hidden"></canvas>
+        <img id="wa-receipt-img" alt="Nota pesanan resmi Corner Co. × QYRA" />
+      </div>
+      <div class="wa-receipt-actions">
+        <button type="button" class="btn btn-blue btn-block" id="wa-share-btn">Bagikan Gambar ke WhatsApp</button>
+        <div class="wa-receipt-sub-actions">
+          <button type="button" class="btn btn-dark btn-sm" id="wa-copy-open-btn">Salin Gambar &amp; Buka WA</button>
+          <button type="button" class="btn btn-ghost-dark btn-sm" id="wa-download-btn">Download Gambar</button>
+          <a href="#" id="wa-text-only-link" class="btn btn-shopee btn-sm" target="_blank" rel="noopener">Buka Chat WA</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js?v=store-47"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="three-scene.js?v=store-45" defer></script>
+</body>
+</html>
